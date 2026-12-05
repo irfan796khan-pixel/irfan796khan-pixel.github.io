@@ -1,0 +1,19 @@
+{"updated":"2026-12-04","items":[
+{"id":"2026-12-04-flow-veo-retire","date":"2026-12-04","cat":"Price watch","title":"Veo 3.1 Fast & Quality leave Flow","short":"Gone Dec 5. Switch reels to Veo 3.1 Lite.","ends":"2026-12-05","url":"https://wavespeed.ai/blog/cost-and-billing/google-flow-pricing-2026/"},
+{"id":"2026-12-04-gemini-student","date":"2026-12-04","cat":"Big freebie","title":"Google AI Pro free 1 year","short":"US college students. Saves 19.99/mo. By Dec 31.","ends":"2026-12-31","url":"https://gemini.google/us/students/?hl=en-US"},
+{"id":"2026-12-04-github-student-pack","date":"2026-12-04","cat":"Big freebie","title":"GitHub Student Pack (~700+ value)","short":"80+ free tools for students. Heroku, Azure, JetBrains.","url":"https://education.github.com/pack"},
+{"id":"2026-12-04-oracle-free","date":"2026-12-04","cat":"Free GPU & server","title":"Oracle: free 4-core 24 GB server forever","short":"Always Free ARM VM + 300 credit for 30 days.","url":"https://www.oracle.com/cloud/free/"},
+{"id":"2026-12-04-modal-gpu","date":"2026-12-04","cat":"Free GPU & server","title":"Modal: 30 free GPU credit every month","short":"Resets monthly. About 50 h on a T4 GPU.","url":"https://modal.com/pricing"},
+{"id":"2026-12-04-kaggle-gpu","date":"2026-12-04","cat":"Free GPU & server","title":"Kaggle: 30 free GPU hours a week","short":"T4 or P100 GPUs. Jobs run up to 12 h.","url":"https://www.kaggle.com/code"},
+{"id":"2026-12-04-lightning-gpu","date":"2026-12-04","cat":"Free GPU & server","title":"Lightning AI: free cloud coding studio","short":"15 free credits/mo, up to ~80 GPU hours.","url":"https://lightning.ai/pricing"},
+{"id":"2026-12-04-gcloud-300","date":"2026-12-04","cat":"Free GPU & server","title":"Google Cloud: 300 credit for 90 days","short":"Plus 1 small e2-micro server free forever.","url":"https://docs.cloud.google.com/free"},
+{"id":"2026-12-04-flow-free-credits","date":"2026-12-04","cat":"Free credits","title":"Google Flow: 50 free credits/day","short":"About 5 free Veo 3.1 Lite clips a day.","url":"https://support.google.com/flow/answer/16526234"},
+{"id":"2026-12-04-free-api-keys","date":"2026-12-04","cat":"Free credits","title":"8 free AI APIs, no card","short":"Gemini, Groq, OpenRouter, Mistral and 4 more.","url":"https://apidog.com/blog/free-ai-api/"},
+{"id":"2026-12-04-mistral-free","date":"2026-12-04","cat":"Free credits","title":"Mistral: 10 free API credit/mo","short":"Comes with the free plan. Refills monthly.","url":"https://fin.ai/learn/ai-credits-for-startups"},
+{"id":"2026-12-04-comfy-8gb","date":"2026-12-04","cat":"Free tool","title":"FLUX Klein runs on 8 GB GPU","short":"Free images on an RTX 5060 in ComfyUI.","url":"https://computingforgeeks.com/flux-3-klein-comfyui/"},
+{"id":"2026-12-04-formo","date":"2026-12-04","cat":"Free tool","title":"Formo: text to 3D print file","short":"10 free credits. STL, 3MF, STEP download.","url":"https://formoai.duckdns.org/ai-3d-generator-comparison"},
+{"id":"2026-12-04-gemini-argon-price","date":"2026-12-04","cat":"Price watch","title":"Gemini 4 Argon API price doubled","short":"Since Dec 1. Was 2 in / 10 out per 1M tokens.","url":"https://blog.mean.ceo/new-ai-model-releases-news-december-2026/"},
+{"id":"2026-12-04-github-models","date":"2026-12-04","cat":"Price watch","title":"GitHub Models API shut down","short":"Retired July 30, 2026.","url":"https://apidog.com/blog/free-ai-api/"},
+{"id":"2026-12-04-mistral-firefox","date":"2026-12-04","cat":"Launch","title":"Mistral Small 4 inside Firefox","short":"Free AI helper in Smart Window (beta).","url":"https://techjacksolutions.com/ai-news/technology/?tag=news-licensing"},
+{"id":"2026-12-04-copilot-jetbrains","date":"2026-12-04","cat":"Launch","title":"Copilot JetBrains: scheduled tasks","short":"Repeat coding jobs on a timer (preview).","url":"https://techjacksolutions.com/ai-news/technology/?tag=function-calling"}
+]}
